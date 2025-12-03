@@ -1,0 +1,51 @@
+        .parent {
+            border: 2px solid;
+            height: 500px;
+            gap: 20px;
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .child {
+            border: 3px solid rgb(184, 255, 246);
+            background-color: rgb(98, 0, 255);
+            
+            height: 100px;
+            width: 100px;
+        }
+
+        .parent2 {
+            border: 2px solid;
+            height: 500px;
+            gap: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+        }
+
+        .child2 {
+             border: 3px solid rgb(184, 255, 246);
+            background-color: rgb(98, 0, 255);
+            
+            height: 100px;
+            width: 100px;
+        }
+
+        .parent3 {
+            border: 2px solid;
+            height: 500px;
+            gap: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .child3 {
+             border: 3px solid rgb(184, 255, 246);
+            background-color: rgb(98, 0, 255);
+            
+            height: 100px;
+            width: 100px;
+        }
